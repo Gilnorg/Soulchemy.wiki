@@ -3,11 +3,11 @@ Turn-based combat takes place in a 2d side-scrolling arena. Each arena may have 
 
 # Entity Stats
 
-Unit stats are divided into two types: Stats and Resources.
+Unit stats are divided into two types: **Stats **and **Resources**.
 
-A Stat is a struct containing two variables: max and current. Max represents the true value of the stat, and should not be changed. Current represents the stat as it is affected by status effects and other factors. 
+A **Stat **is a struct containing two variables: _max _and _current_. _Max _represents the true value of the stat, and should not be changed. _Current _represents the stat as it is affected by status effects and other factors. 
 
-A Resource is a struct containing three variables, max, trueMax and current. TrueMax represents the proper maximum value of the resource, and should not be changed. Max represents the maximum value of the resource as it is affected by status effects and other factors. Current represents how much of the resource remains to be used. Best practice is to not allow this value to drop below zero.
+A **Resource **is a struct containing three variables, _max_, _trueMax _and _current_. _TrueMax _represents the proper maximum value of the resource, and should not be changed. _Max _represents the maximum value of the resource as it is affected by status effects and other factors. _Current _represents how much of the resource remains to be used. Best practice is to not allow this value to drop below zero.
 
 Both Stats and Resources have a method called Reset() which sets current = max, but Resources also have a method called TrueReset(), which sets current = max = trueMax.
 

@@ -1,7 +1,7 @@
 Turn-based combat takes place in a 2d side-scrolling arena. Each arena may have a maximum of six (6) units total, including the player and their companion. Turns progress in a fixed pattern, starting with the unit with the highest speed and continuing until all units have gone before starting again.
 
 
-## Entity Stats
+# Entity Stats
 
 Unit stats are divided into two types: Stats and Resources.
 
@@ -12,7 +12,7 @@ A Resource is a struct containing three variables, max, trueMax and current. Tru
 Both Stats and Resources have a method called Reset() which sets current = max, but Resources also have a method called TrueReset(), which sets current = max = trueMax.
 
 
-Actions
+# Actions
 
 Entities perform actions by setting three variables, currentTarget, currentAttack, and currentAnim, (which can be done using SetAttack()) then using the PlayAttack() method, which triggers currentAnim. The animations performed by PlayAttack should contain two animation events, one being RunAttack() (which runs currentAttack on currentTarget) and the other being Advance(), which advances the battle to the next turn.
 

@@ -1,7 +1,7 @@
 Turn-based combat takes place in a 2d side-scrolling arena. Each arena may have a maximum of six (6) units total, including the player and their companion. Turns progress in a fixed pattern, starting with the unit with the highest speed and continuing until all units have gone before starting again.
 
 
-Entity Stats
+## Entity Stats
 
 Unit stats are divided into two types: Stats and Resources.
 

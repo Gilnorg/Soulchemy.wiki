@@ -24,7 +24,7 @@ hp - Represents current health
 
 mov - Represents ability to move across the battlefield.
 
-lust - Represents current level of arousal. (This stat is displayed in reverse; although it will appear to the player to increase, in code it decreases just like any other resource)
+lust - Represents current level of arousal. (This stat is displayed in reverse; although it will appear to the player to increase, in code it decreases just like any other resource) (TODO - Not fully implemented)
 
 **Stats**
 

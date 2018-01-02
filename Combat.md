@@ -1,5 +1,10 @@
 Turn-based combat takes place in a 2d side-scrolling arena. Each arena may have a maximum of six (6) units total, including the player and their companion. Turns progress in a fixed pattern, starting with the unit with the highest speed and continuing until all units have gone before starting again.
 
+# Win / Loss States
+
+The player will win the battle if all entities with alliances different from their own are KO'd or permanently stunned. The player will lose if they are KO'd, regardless of whether their companion is still active. 
+
+If the player is defeated, they lose the contents of their inventory, excepting any special items. They will also be returned to the closest town, and will lose several in-game hours of time. They may also have to deal with Mistress Sera's wrath, if they are unable to fulfill her demands.
 
 # Entity Stats
 
@@ -10,6 +15,29 @@ A **Stat** is a struct containing two variables: int _max_ and int _current_. _M
 A **Resource** is a struct containing three variables, int _max_, int _trueMax_ and int _current_. _TrueMax_ represents the proper maximum value of the resource, and should not be changed. _Max_ represents the maximum value of the resource as it is affected by status effects and other factors. _Current_ represents how much of the resource remains to be used. Best practice is to not allow this value to drop below zero.
 
 Both Stats and Resources have a method called Reset() which sets current = max, but Resources also have a method called TrueReset(), which sets current = max = trueMax.
+
+As of time of writing, entities have the following stats:
+
+Resources
+
+hp - Represents current health
+mov - Represents ability to move across the battlefield.
+lust - Represents current level of arousal. (This stat is displayed in reverse; although it will appear to the player to increase, in code it decreases just like any other resource)
+
+Stats
+
+atk - Represents capacity for damage output with basic attack.
+spd - Represents speed. Faster entities get to go before slower ones.
+movRegen - Represents the amount of mov regenerated at the end of an entity's turn.
+
+
+def - Represents resistance to physical damage.
+resFire - Represents resistance to fire damage.
+resSound - Represents resistance to sound damage.
+resSalt - Represents resistance to salt damage.
+resSilver - Represents resistance to silver damage.
+
+Resistances can be accessed via GetResistance(string res).
 
 # Movement
 
@@ -36,3 +64,8 @@ Attack - Simple attack which deals your current weapon's damage (TODO) to one ad
 (TODO)Flee - Attempts to flee the battle, prematurely ending it. If this is not successful, the player loses a turn. This will also vastly increase the chance for an enemy to successfully grapple them. (as of the time of this writing, the Flee button instead advances battle for debug purposes.)
 
 Use Item - Uses an item on an enemy. This may be a potion, which affect a single target and can only be used on adjacent entities, or a bomb, which has infinite range and may affect multiple targets. Potion ingredients obviously cannot be used for this purpose, as they have no function by themselves.
+
+
+# Set Pieces
+
+Each tile of the map may contain up to six (6) set pieces. These can range from bushes to statues to big ol floppy dildoes to whatever. Some set pieces have in-combat effects, while others do not.

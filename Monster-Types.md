@@ -15,6 +15,20 @@ Monsters are encountered randomly while exploring the wilderness, as well as dur
 
 ## Slime
 
+Your basic RPG staple. Has two attacks, a regular attack which damages one unit and a splash attack which hits both adjacent units. In easy mode, it performs it's splash attack every third turn, while in hard mode it performs this attack semi-randomly. It appears close to town.
+
+Description: A blob of slippery goo that grew a brain somehow. Weak and easily frightened, but watch out for its splash attack.
+
+Stats: 
+hp - 5
+mov - 2
+lust - 3
+
+atk - 2
+def - 0
+spd - 3
+movRegen - 1
+
 ## Grimrose
 
 ## Arborgard Golem

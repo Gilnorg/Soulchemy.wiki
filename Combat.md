@@ -29,7 +29,10 @@ Enemy and companion actions are controlled through AI via similar means.
 
 **Types of Player Actions:**
 
-    Attack - Simple attack which deals your current weapon's damage (TODO) to one adjacent enemy.
-    (TODO)Grapple - Grabs an adjacent entity and forces them into an impromptu sex scene, which lasts for a maximum of three turns. During this time, both participants are unable to attack, and damage done to one also damages the other. Each turn, both participants' lust.current is increased by a semi-random amount, until one maxes out and ends the encounter. Whichever entity orgasms first will become permanently stunned until the end of battle, while the other has their lust reset to zero. When the player does this, it will generate a Monster Essence item, regardless of whether or not the encounter was successful. Enemy units are also able to perform this action. 
-    (TODO)Flee - Attempts to flee the battle, prematurely ending it. If this is not successful, the player loses a turn. This will also vastly increase the chance for an enemy to successfully grapple them. (as of the time of this writing, the Flee button instead advances battle for debug purposes.)
-    Use Item - Uses an item on an enemy. This may be a potion, which affect a single target and can only be used on adjacent entities, or a bomb, which has infinite range and may affect multiple targets. Potion ingredients obviously cannot be used for this purpose, as they have no function by themselves.
+Attack - Simple attack which deals your current weapon's damage (TODO) to one adjacent enemy.
+
+(TODO)Grapple - Grabs an adjacent entity and forces them into an impromptu sex scene, which lasts for a maximum of three turns. During this time, both participants are unable to attack, and damage done to one also damages the other. Each turn, both participants' lust.current is increased by a semi-random amount, until one maxes out and ends the encounter. Whichever entity orgasms first will become permanently stunned until the end of battle, while the other has their lust reset to zero. When the player does this, it will generate a Monster Essence item, regardless of whether or not the encounter was successful. Enemy units are also able to perform this action. 
+
+(TODO)Flee - Attempts to flee the battle, prematurely ending it. If this is not successful, the player loses a turn. This will also vastly increase the chance for an enemy to successfully grapple them. (as of the time of this writing, the Flee button instead advances battle for debug purposes.)
+
+Use Item - Uses an item on an enemy. This may be a potion, which affect a single target and can only be used on adjacent entities, or a bomb, which has infinite range and may affect multiple targets. Potion ingredients obviously cannot be used for this purpose, as they have no function by themselves.

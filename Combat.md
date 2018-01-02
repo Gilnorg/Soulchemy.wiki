@@ -11,6 +11,13 @@ A **Resource** is a struct containing three variables, int _max_, int _trueMax_ 
 
 Both Stats and Resources have a method called Reset() which sets current = max, but Resources also have a method called TrueReset(), which sets current = max = trueMax.
 
+# Movement
+
+Each entity has the ability to move back and forth across the battlefield. Each time an entity moves, their mov.current stat is reduced. The player regains mov when returning to the position they started their turn in, allowing them to experiment with different strategies during their turn. At the end of their turn, all entities regain an amount of mov equal to their movRegen.current stat. If an entity has no remaining mov, they cannot move any further.
+
+Entities cannot move across other entities if their Blocking variable is true. In the case of multi-tile entities, or spontaneous orgies, an entity that tries to move across the mass will need to cross the entire mass without stopping (this still only consumes one mov point).
+
+Certain attacks are limited to adjacent units only, and others hit multiple units at once, so the player will need to move back and forth in order to both avoid attacks, and trigger them in more opportune places so that other units are also hurt. Since the player's main sources of damage is their limited supply of potions and their AI-controlled partner, this is often the best way to influence the outcome of battle.
 
 # Actions
 
@@ -19,3 +26,5 @@ Entities perform actions by setting three variables, Entity _currentTarget_, del
 Player actions are performed through button presses. First, the player selects an action they wish to perform (this may be using an item, performing an attack, grappling, or fleeing). Then, they select an entity they wish to perform this action on. Provided the entity is within range (as displayed by the presence of a red attack indicator) the entity returns a self-reference to the player, who plays the attack and advances the battle.
 
 Enemy and companion actions are controlled through AI via similar means.
+
+### Types of Player Actions:

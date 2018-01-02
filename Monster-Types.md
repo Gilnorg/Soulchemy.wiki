@@ -20,13 +20,20 @@ Your basic RPG staple. Has two attacks, a regular attack which damages one unit 
 Description: A blob of slippery goo that grew a brain somehow. Weak and easily frightened, but watch out for its splash attack.
 
 Stats: 
+
 hp - 5
+
 mov - 2
+
 lust - 3
 
+
 atk - 2
+
 def - 0
+
 spd - 3
+
 movRegen - 1
 
 ## Grimrose

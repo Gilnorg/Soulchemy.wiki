@@ -1,21 +1,26 @@
 Monsters are encountered randomly while exploring the wilderness, as well as during certain scripted encounters.
 
-Table of Contents:
+# Table of Contents:
 [Slime](https://github.com/Gilnorg/Soulchemy/wiki/Monster-Types#slime)
+
 [Grimrose](https://github.com/Gilnorg/Soulchemy/wiki/Monster-Types#grimrose)
+
 [Arborgard Golem](https://github.com/Gilnorg/Soulchemy/wiki/Monster-Types#arborgard-golem)
+
 [Sabrewolf](https://github.com/Gilnorg/Soulchemy/wiki/Monster-Types#sabrewolf)
+
 [Groklurk Brawler](https://github.com/Gilnorg/Soulchemy/wiki/Monster-Types#groklurk-brawler)
+
 [Groklurk Breeder](https://github.com/Gilnorg/Soulchemy/wiki/Monster-Types#groklurk-breeder)
 
-# Slime
+## Slime
 
-# Grimrose
+## Grimrose
 
-# Arborgard Golem
+## Arborgard Golem
  
-# Sabrewolf
+## Sabrewolf
 
-# Groklurk Brawler
+## Groklurk Brawler
 
-# Groklurk Breeder
+## Groklurk Breeder

@@ -72,4 +72,6 @@ Use Item - Uses an item on an enemy. This may be a potion, which affect a single
 
 # Set Pieces
 
-Each tile of the map may contain up to six (6) set pieces. These can range from bushes to statues to big ol floppy dildoes to whatever. Some set pieces have in-combat effects, while others do not.
+Each tile of the map may contain up to six (6) set pieces. These can range from bushes to statues to big ol floppy dildoes to whatever. Some set pieces have in-combat effects, while others do not. An example is a bush, which may contain alchemy ingredients, which can be set on fire to damage entities over time, destroying the loot in the process.
+
+The set piece a unit is standing on is determined using Entity.LocNormal, which returns the location of an entity normalized around the center of the setPieces array. As an example, if a battle contains three units, the entity at loc = 0 will be standing on setPieces[1].

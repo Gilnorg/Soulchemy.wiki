@@ -18,16 +18,20 @@ Both Stats and Resources have a method called Reset() which sets current = max, 
 
 As of time of writing, entities have the following stats:
 
-Resources
+**Resources**
 
 hp - Represents current health
+
 mov - Represents ability to move across the battlefield.
+
 lust - Represents current level of arousal. (This stat is displayed in reverse; although it will appear to the player to increase, in code it decreases just like any other resource)
 
-Stats
+**Stats**
 
 atk - Represents capacity for damage output with basic attack.
+
 spd - Represents speed. Faster entities get to go before slower ones.
+
 movRegen - Represents the amount of mov regenerated at the end of an entity's turn.
 
 

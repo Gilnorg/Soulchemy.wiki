@@ -38,6 +38,14 @@ spd - 3
 
 movRegen - 1
 
+resFire - -50
+
+resSound - 75
+
+resSalt - -15
+
+resSilver - 0
+
 ## Grimrose
 
 ## Arborgard Golem

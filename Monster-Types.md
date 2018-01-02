@@ -23,28 +23,17 @@ Description: A blob of slippery goo that grew a brain somehow. Weak and easily f
 
 Stats: 
 
-hp - 5
-
-mov - 2
-
-lust - 3
+hp - 5   mov - 2   lust - 3
 
 
-atk - 2
+atk - 2   def - 0
 
-def - 0
+spd - 3   movRegen - 1
 
-spd - 3
 
-movRegen - 1
+resFire - -50   resSound - 75
 
-resFire - -50
-
-resSound - 75
-
-resSalt - -15
-
-resSilver - 0
+resSalt - -15   resSilver - 0
 
 ## Grimrose
 

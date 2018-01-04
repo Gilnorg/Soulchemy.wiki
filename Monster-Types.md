@@ -35,9 +35,31 @@ resFire - -50   resSound - 75
 
 resSalt - -25   resSilver - 0
 
-## Grimrose
+## Arborgard Golem
 
 ![Arborgard Golem](https://github.com/Gilnorg/Soulchemy/blob/master/Assets/Art/Characters/ArborgardGolem/arborgardGolem.png)
+
+(TODO)
+
+A wooden golem that has been driven mad by the poison in the water. Its alliance differs from most other monsters, so it is sometimes beneficial to avoid attacking it so it can damage enemies. Its small size means its atk is very low, so it uses spells to decrease opponents' defense and heal itself and surrounding entities. It can also summon a totem, which blocks enemy units from moving across it. If the battle contains spirits, it will use the Banish spell to deal heavy damage to spiritual entities.
+
+Description: Looks like a wooden toy, but the wishes of the villagers have brought it to life to protect them. Sadly, something has made it go crazy, and now it can't tell friend from foe.
+
+Stats:
+
+hp - 7   mov - 5   lust - 6
+
+
+atk - 1   def - 15
+
+spd - 4   movRegen - 2
+
+
+resFire - -100   resSound - 15
+
+resSalt - -30   resSilver - -75
+
+## Grimrose
 
 (TODO)
 
@@ -59,28 +81,6 @@ resFire - -75   resSound - 90
 
 resSalt - -65   resSilver - 0
 
-## Arborgard Golem
-
-(TODO)
-
-A wooden golem that has been driven mad by the poison in the water. Its alliance differs from most other monsters, so it is sometimes beneficial to avoid attacking it so it can damage enemies. Its small size means its atk is very low, so it uses spells to decrease opponents' defense and heal itself and surrounding entities. It can also summon a totem, which blocks enemy units from moving across it. If the battle contains spirits, it will use the Banish spell to deal heavy damage to spiritual entities.
-
-Description: Looks like a wooden toy, but the wishes of the villagers have brought it to life to protect them. Sadly, something has made it go crazy, and now it can't tell friend from foe.
-
-Stats:
-
-hp - 7   mov - 5   lust - 6
-
-
-atk - 1   def - 15
-
-spd - 4   movRegen - 2
-
-
-resFire - -100   resSound - 15
-
-resSalt - -30   resSilver - -75
- 
 ## Sabrewolf
 
 (TODO)

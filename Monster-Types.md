@@ -3,9 +3,9 @@ Monsters are encountered randomly while exploring the wilderness, as well as dur
 # Table of Contents:
 [Slime](https://github.com/Gilnorg/Soulchemy/wiki/Monster-Types#slime)
 
-[Grimrose](https://github.com/Gilnorg/Soulchemy/wiki/Monster-Types#grimrose)
-
 [Arborgard Golem](https://github.com/Gilnorg/Soulchemy/wiki/Monster-Types#arborgard-golem)
+
+[Grimrose](https://github.com/Gilnorg/Soulchemy/wiki/Monster-Types#grimrose)
 
 [Sabrewolf](https://github.com/Gilnorg/Soulchemy/wiki/Monster-Types#sabrewolf)
 

@@ -37,6 +37,8 @@ resSalt - -25   resSilver - 0
 
 ## Grimrose
 
+![Arborgard Golem](https://github.com/Gilnorg/Soulchemy/blob/master/Assets/Art/Characters/ArborgardGolem/arborgardGolem.png)
+
 (TODO)
 
 A huge, writhing mass of vines that try to grab you and plunder your butt. It has a vine slam attack which hurts all the units adjacent to itself in a specific direction, a grab move which yanks its target over to itself and grapples it, and a spore move which increases the lust of nearby enemies. It prioritizes the enemy unit with the lowest health.

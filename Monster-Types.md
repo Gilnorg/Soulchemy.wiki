@@ -57,7 +57,7 @@ spd - 4   movRegen - 2
 
 resFire - -100   resSound - 15
 
-resSalt - -30   resSilver - -75
+resSalt - 30   resSilver - 75
 
 ## Grimrose
 

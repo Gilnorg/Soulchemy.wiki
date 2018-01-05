@@ -39,9 +39,7 @@ resSalt - -25   resSilver - 0
 
 ![Arborgard Golem](https://github.com/Gilnorg/Soulchemy/blob/master/Assets/Art/Characters/ArborgardGolem/arborgardGolem.png)
 
-(TODO)
-
-A wooden golem that has been driven mad by the poison in the water. Its alliance differs from most other monsters, so it is sometimes beneficial to avoid attacking it so it can damage enemies. Its small size means its atk is very low, so it uses spells to decrease opponents' defense and heal itself and surrounding entities. It can also summon a totem, which blocks enemy units from moving across it. If the battle contains spirits, it will use the Banish spell to deal heavy damage to spiritual entities.
+A wooden golem that has been driven mad by the poison in the water. Its alliance differs from most other monsters, so it is sometimes beneficial to avoid attacking it so it can damage enemies. Its small size means its atk is very low, (TODO) so it uses spells to decrease opponents' defense and heal itself and surrounding entities. It can also summon a totem, which blocks enemy units from moving across it. If the battle contains spirits, it will use the Banish spell to deal heavy damage to spiritual entities.
 
 Description: Looks like a wooden toy, but the wishes of the villagers have brought it to life to protect them. Sadly, something has made it go crazy, and now it can't tell friend from foe.
 
